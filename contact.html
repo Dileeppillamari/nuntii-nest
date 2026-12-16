@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nuntii Nest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="top-header container flex">
+            <div class="logo-box flex">
+                <a href="index.html" class="company-logo">
+                    <img src="images/NewsNest.png" alt="Nuntii Nest Logo">
+                </a>
+                <div class="datetime-box" id="date-time">Loading date...</div>
+            </div>
+        </div>
+
+        <div class="main-nav container flex">
+            <div class="nav-links">
+                <ul class="flex">
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Finance</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Politics</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Entertainment</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Technology</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Weather</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Sports</li>
+                </ul>
+            </div>
+            <div class="search-bar flex">
+                <input id="search-text" type="text" class="news-input" placeholder="e.g. Science">
+                <button id="search-button" class="search-button" onclick="window.location.href='news.html?q=' + encodeURIComponent(document.getElementById('search-text').value)">Search</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="contact-container container">
+            <h1>Contact Us</h1>
+            <h2>Questions or Feedback?</h2>
+            <p>If you have feedback about the Nuntii Nest news portal, a broken feed, or a general question, reach out using the details below.</p>
+
+            <h3>Email</h3>
+            <p><a href="mailto:support@nuntiineست.com">support@nuntiineest.com</a></p>
+
+            <h3>Note About Articles</h3>
+            <p>Nuntii Nest does not write or host news articles. If you have a correction or inquiry about a specific story, please contact the original publisher linked on the article card.</p>
+
+            <h3>Send Feedback</h3>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks for your feedback!'); this.reset();">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Feedback or Message" required></textarea>
+                <button type="submit" class="search-button">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p>© 2025 Nuntii Nest. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

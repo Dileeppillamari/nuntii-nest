@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Nuntii Nest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="top-header container flex">
+            <div class="logo-box flex">
+                <a href="index.html" class="company-logo">
+                    <img src="images/NewsNest.png" alt="Nuntii Nest Logo">
+                </a>
+                <div class="datetime-box" id="date-time">Loading date...</div>
+            </div>
+        </div>
+
+        <div class="main-nav container flex">
+            <div class="nav-links">
+                <ul class="flex">
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Finance</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Politics</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Entertainment</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Technology</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Weather</li>
+                    <li class="hover-link nav-item" onclick="window.location.href='index.html'">Sports</li>
+                </ul>
+            </div>
+            <div class="search-bar flex">
+                <input id="search-text" type="text" class="news-input" placeholder="e.g. Science">
+                <button id="search-button" class="search-button" onclick="window.location.href='news.html?q=' + encodeURIComponent(document.getElementById('search-text').value)">Search</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="privacy-content container">
+            <h1>Privacy Policy</h1>
+            <h2>Your Privacy Matters</h2>
+            <p>Nuntii Nest respects your privacy. We do not require user accounts, do not have a login system, and do not collect or store any personal information.</p>
+
+            <h3>No Personal Data Stored</h3>
+            <p>We do not store names, emails, passwords, or user profiles anywhere on our site.</p>
+
+            <h3>No Tracking Cookies</h3>
+            <p>Nuntii Nest does not use tracking cookies or store login sessions.</p>
+
+            <h3>News Content</h3>
+            <p>All articles are fetched live from public third-party news feeds. Clicking an article opens the original publisher's website.</p>
+
+            <h3>Third-Party Services</h3>
+            <p>External RSS feeds and news sources have their own privacy policies once you visit them.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p>© 2025 Nuntii Nest. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
