@@ -272,17 +272,6 @@ main {
     margin-bottom: 10px;
 }
 
-.social-links {
-    display: flex;
-    gap: 16px;
-    margin-top: 8px;
-}
-
-.social-links a {
-    color: var(--accent-orange);
-    font-size: 14px;
-}
-
 .contact-form {
     display: flex;
     flex-direction: column;
